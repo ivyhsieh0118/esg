@@ -1,0 +1,1171 @@
+
+========== 測試樣本 1 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 2 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 3 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 4 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 5 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 6 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 7 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 8 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 9 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 10 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 11 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 12 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 13 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 14 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 15 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 16 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 17 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 18 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 19 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 20 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 21 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 22 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 23 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 24 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 25 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 26 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 27 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 28 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 29 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 30 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 31 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 32 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 33 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 34 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 35 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 36 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 37 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 38 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 39 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 40 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 41 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 42 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 43 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 44 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 45 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 46 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 47 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 48 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 49 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 50 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 51 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 52 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 53 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 54 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 55 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 56 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 57 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 58 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 59 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 60 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 61 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 62 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 63 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 64 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 65 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 66 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 67 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 68 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 69 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 70 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 71 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 72 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 73 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 74 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 75 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 76 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 77 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 78 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 79 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 80 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 81 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 82 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 83 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 84 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 85 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 86 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 87 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 88 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 89 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 90 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 91 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 92 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 93 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 94 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 95 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 96 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 97 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 98 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 99 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 100 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 101 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 102 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 103 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 104 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 105 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 106 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 107 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 108 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 109 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 110 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 111 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 112 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 113 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 114 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 115 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 116 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 117 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 118 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 119 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 120 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 121 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 122 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 123 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 124 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 125 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 126 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 127 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 128 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 129 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 130 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 131 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 132 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 133 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 134 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 135 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 136 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 137 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 138 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 139 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 140 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 141 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 142 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 143 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 144 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 145 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 146 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 147 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 148 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 149 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 150 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 151 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 152 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 153 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 154 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 155 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 156 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 157 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 158 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 159 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 160 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 161 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 162 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 163 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 164 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 165 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 166 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 167 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 168 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 169 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 170 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 171 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 172 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 173 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 174 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 175 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 176 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 177 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 178 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 179 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 180 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 181 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 182 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 183 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 184 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 185 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 186 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 187 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 188 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 189 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 190 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 191 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 192 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 193 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 194 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 195 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 196 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 197 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 198 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================
+
+========== 測試樣本 199 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 200 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+⚠️ [錯題標記] 此題未完全命中
+========================================

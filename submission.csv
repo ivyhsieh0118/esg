@@ -1,0 +1,1001 @@
+﻿id,promise_status,verification_timeline,evidence_status,evidence_quality
+10001,Yes,already,No,N/A
+10002,Yes,between_2_and_5_years,Yes,Not Clear
+10003,Yes,between_2_and_5_years,Yes,Not Clear
+10004,Yes,already,Yes,Clear
+10005,Yes,already,Yes,Clear
+10006,Yes,between_2_and_5_years,Yes,Clear
+10007,Yes,between_2_and_5_years,Yes,Clear
+10008,Yes,between_2_and_5_years,Yes,Clear
+10009,Yes,between_2_and_5_years,No,N/A
+10010,Yes,between_2_and_5_years,Yes,Clear
+10011,Yes,already,Yes,Clear
+10012,Yes,already,Yes,Clear
+10013,No,N/A,N/A,N/A
+10014,Yes,more_than_5_years,Yes,Not Clear
+10015,Yes,between_2_and_5_years,Yes,Not Clear
+10016,Yes,more_than_5_years,Yes,Not Clear
+10017,Yes,between_2_and_5_years,Yes,Misleading
+10018,Yes,more_than_5_years,Yes,Clear
+10019,Yes,more_than_5_years,No,N/A
+10020,Yes,more_than_5_years,Yes,Not Clear
+10021,Yes,already,Yes,Clear
+10022,Yes,between_2_and_5_years,No,N/A
+10023,Yes,between_2_and_5_years,Yes,Clear
+10024,Yes,between_2_and_5_years,Yes,Not Clear
+10025,Yes,between_2_and_5_years,Yes,Clear
+10026,Yes,already,Yes,Clear
+10027,No,N/A,N/A,N/A
+10028,Yes,already,Yes,Clear
+10029,No,N/A,N/A,N/A
+10030,Yes,already,Yes,Clear
+10031,Yes,more_than_5_years,Yes,Clear
+10032,Yes,already,Yes,Clear
+10033,Yes,already,Yes,Clear
+10034,Yes,already,Yes,Clear
+10035,Yes,already,Yes,Clear
+10036,No,N/A,N/A,N/A
+10037,Yes,between_2_and_5_years,No,N/A
+10038,Yes,already,Yes,Clear
+10039,Yes,more_than_5_years,Yes,Clear
+10040,Yes,already,Yes,Clear
+10041,Yes,already,Yes,Clear
+10042,Yes,more_than_5_years,Yes,Not Clear
+10043,No,N/A,N/A,N/A
+10044,No,N/A,N/A,N/A
+10045,Yes,already,Yes,Clear
+10046,Yes,between_2_and_5_years,Yes,Clear
+10047,Yes,already,Yes,Clear
+10048,Yes,more_than_5_years,Yes,Clear
+10049,Yes,already,Yes,Clear
+10050,Yes,more_than_5_years,No,N/A
+10051,No,N/A,N/A,N/A
+10052,Yes,more_than_5_years,Yes,Not Clear
+10053,Yes,between_2_and_5_years,Yes,Not Clear
+10054,Yes,more_than_5_years,Yes,Clear
+10055,Yes,already,Yes,Clear
+10056,Yes,between_2_and_5_years,Yes,Clear
+10057,Yes,already,Yes,Not Clear
+10058,No,N/A,N/A,N/A
+10059,Yes,already,No,N/A
+10060,Yes,between_2_and_5_years,Yes,Clear
+10061,Yes,more_than_5_years,Yes,Clear
+10062,Yes,between_2_and_5_years,Yes,Not Clear
+10063,Yes,already,Yes,Clear
+10064,Yes,between_2_and_5_years,Yes,Not Clear
+10065,Yes,already,Yes,Clear
+10066,No,N/A,N/A,N/A
+10067,Yes,more_than_5_years,Yes,Clear
+10068,No,N/A,N/A,N/A
+10069,No,N/A,N/A,N/A
+10070,No,N/A,N/A,N/A
+10071,Yes,between_2_and_5_years,Yes,Not Clear
+10072,Yes,already,Yes,Clear
+10073,No,N/A,N/A,N/A
+10074,Yes,already,Yes,Clear
+10075,Yes,already,Yes,Clear
+10076,Yes,more_than_5_years,Yes,Not Clear
+10077,Yes,already,Yes,Not Clear
+10078,Yes,more_than_5_years,Yes,Clear
+10079,Yes,more_than_5_years,Yes,Clear
+10080,Yes,more_than_5_years,Yes,Not Clear
+10081,Yes,between_2_and_5_years,No,N/A
+10082,No,N/A,N/A,N/A
+10083,Yes,more_than_5_years,Yes,Clear
+10084,Yes,between_2_and_5_years,No,N/A
+10085,Yes,more_than_5_years,Yes,Clear
+10086,Yes,already,Yes,Clear
+10087,Yes,more_than_5_years,Yes,Clear
+10088,Yes,between_2_and_5_years,Yes,Not Clear
+10089,Yes,between_2_and_5_years,Yes,Clear
+10090,Yes,between_2_and_5_years,Yes,Not Clear
+10091,Yes,more_than_5_years,No,N/A
+10092,Yes,more_than_5_years,Yes,Clear
+10093,No,N/A,N/A,N/A
+10094,Yes,between_2_and_5_years,Yes,Clear
+10095,Yes,more_than_5_years,Yes,Clear
+10096,Yes,more_than_5_years,Yes,Not Clear
+10097,No,N/A,N/A,N/A
+10098,Yes,between_2_and_5_years,Yes,Clear
+10099,Yes,more_than_5_years,Yes,Clear
+10100,Yes,more_than_5_years,Yes,Clear
+10101,Yes,more_than_5_years,Yes,Not Clear
+10102,Yes,already,Yes,Clear
+10103,Yes,between_2_and_5_years,Yes,Clear
+10104,No,N/A,N/A,N/A
+10105,Yes,more_than_5_years,Yes,Clear
+10106,Yes,between_2_and_5_years,Yes,Clear
+10107,Yes,more_than_5_years,Yes,Clear
+10108,Yes,already,Yes,Clear
+10109,No,N/A,N/A,N/A
+10110,Yes,already,Yes,Clear
+10111,Yes,already,Yes,Clear
+10112,Yes,more_than_5_years,Yes,Clear
+10113,Yes,between_2_and_5_years,No,N/A
+10114,Yes,between_2_and_5_years,Yes,Clear
+10115,Yes,between_2_and_5_years,Yes,Not Clear
+10116,Yes,more_than_5_years,Yes,Clear
+10117,Yes,more_than_5_years,No,N/A
+10118,Yes,between_2_and_5_years,No,N/A
+10119,Yes,already,Yes,Clear
+10120,Yes,already,Yes,Clear
+10121,Yes,already,Yes,Clear
+10122,Yes,more_than_5_years,Yes,Clear
+10123,No,N/A,N/A,N/A
+10124,No,N/A,N/A,N/A
+10125,Yes,between_2_and_5_years,Yes,Clear
+10126,Yes,already,No,N/A
+10127,Yes,more_than_5_years,No,N/A
+10128,No,N/A,N/A,N/A
+10129,Yes,more_than_5_years,Yes,Not Clear
+10130,No,N/A,N/A,N/A
+10131,No,N/A,N/A,N/A
+10132,Yes,already,Yes,Clear
+10133,No,N/A,N/A,N/A
+10134,Yes,already,Yes,Clear
+10135,Yes,already,Yes,Not Clear
+10136,Yes,more_than_5_years,No,N/A
+10137,Yes,more_than_5_years,Yes,Clear
+10138,Yes,already,Yes,Clear
+10139,Yes,already,Yes,Clear
+10140,Yes,already,Yes,Clear
+10141,Yes,already,Yes,Clear
+10142,Yes,more_than_5_years,Yes,Clear
+10143,Yes,already,Yes,Not Clear
+10144,Yes,already,Yes,Clear
+10145,Yes,more_than_5_years,Yes,Clear
+10146,Yes,between_2_and_5_years,Yes,Clear
+10147,Yes,between_2_and_5_years,Yes,Clear
+10148,Yes,more_than_5_years,Yes,Clear
+10149,Yes,already,Yes,Clear
+10150,Yes,between_2_and_5_years,No,N/A
+10151,Yes,already,Yes,Clear
+10152,Yes,more_than_5_years,Yes,Clear
+10153,No,N/A,N/A,N/A
+10154,Yes,already,Yes,Clear
+10155,Yes,more_than_5_years,Yes,Clear
+10156,Yes,more_than_5_years,Yes,Clear
+10157,Yes,already,Yes,Clear
+10158,Yes,already,No,N/A
+10159,Yes,already,Yes,Not Clear
+10160,Yes,more_than_5_years,Yes,Clear
+10161,Yes,between_2_and_5_years,Yes,Not Clear
+10162,Yes,more_than_5_years,Yes,Clear
+10163,No,N/A,N/A,N/A
+10164,Yes,more_than_5_years,Yes,Clear
+10165,Yes,already,Yes,Clear
+10166,Yes,more_than_5_years,Yes,Clear
+10167,No,N/A,N/A,N/A
+10168,Yes,already,Yes,Clear
+10169,Yes,already,Yes,Clear
+10170,Yes,already,Yes,Not Clear
+10171,Yes,already,No,N/A
+10172,Yes,between_2_and_5_years,No,N/A
+10173,No,N/A,N/A,N/A
+10174,Yes,more_than_5_years,No,N/A
+10175,Yes,more_than_5_years,Yes,Clear
+10176,Yes,more_than_5_years,Yes,Clear
+10177,Yes,between_2_and_5_years,Yes,Clear
+10178,Yes,more_than_5_years,Yes,Clear
+10179,Yes,more_than_5_years,Yes,Not Clear
+10180,Yes,already,Yes,Clear
+10181,Yes,between_2_and_5_years,No,N/A
+10182,Yes,between_2_and_5_years,Yes,Not Clear
+10183,Yes,more_than_5_years,Yes,Clear
+10184,Yes,already,Yes,Clear
+10185,Yes,more_than_5_years,Yes,Clear
+10186,Yes,between_2_and_5_years,Yes,Not Clear
+10187,Yes,between_2_and_5_years,Yes,Clear
+10188,Yes,between_2_and_5_years,No,N/A
+10189,No,N/A,N/A,N/A
+10190,Yes,between_2_and_5_years,No,N/A
+10191,Yes,already,Yes,Clear
+10192,Yes,more_than_5_years,Yes,Clear
+10193,Yes,between_2_and_5_years,No,N/A
+10194,Yes,more_than_5_years,Yes,Clear
+10195,No,N/A,N/A,N/A
+10196,Yes,more_than_5_years,Yes,Clear
+10197,Yes,already,Yes,Clear
+10198,Yes,already,Yes,Clear
+10199,Yes,more_than_5_years,Yes,Clear
+10200,Yes,already,No,N/A
+10201,No,N/A,N/A,N/A
+10202,Yes,already,Yes,Clear
+10203,No,N/A,N/A,N/A
+10204,Yes,within_2_years,Yes,Clear
+10205,Yes,already,Yes,Clear
+10206,Yes,more_than_5_years,Yes,Clear
+10207,Yes,already,Yes,Clear
+10208,Yes,more_than_5_years,Yes,Not Clear
+10209,No,N/A,N/A,N/A
+10210,Yes,more_than_5_years,Yes,Not Clear
+10211,Yes,more_than_5_years,Yes,Clear
+10212,Yes,already,No,N/A
+10213,Yes,more_than_5_years,Yes,Clear
+10214,No,N/A,N/A,N/A
+10215,Yes,more_than_5_years,Yes,Clear
+10216,Yes,already,Yes,Clear
+10217,Yes,between_2_and_5_years,Yes,Clear
+10218,Yes,within_2_years,Yes,Clear
+10219,Yes,already,Yes,Clear
+10220,Yes,more_than_5_years,Yes,Clear
+10221,No,N/A,N/A,N/A
+10222,Yes,already,Yes,Clear
+10223,No,N/A,N/A,N/A
+10224,Yes,already,Yes,Clear
+10225,Yes,already,Yes,Not Clear
+10226,Yes,between_2_and_5_years,Yes,Not Clear
+10227,Yes,between_2_and_5_years,No,N/A
+10228,Yes,already,Yes,Clear
+10229,Yes,between_2_and_5_years,Yes,Not Clear
+10230,Yes,already,Yes,Clear
+10231,Yes,between_2_and_5_years,Yes,Clear
+10232,Yes,between_2_and_5_years,Yes,Clear
+10233,Yes,more_than_5_years,Yes,Clear
+10234,No,N/A,N/A,N/A
+10235,Yes,between_2_and_5_years,Yes,Clear
+10236,Yes,between_2_and_5_years,Yes,Not Clear
+10237,Yes,between_2_and_5_years,Yes,Not Clear
+10238,Yes,already,Yes,Clear
+10239,Yes,already,Yes,Clear
+10240,Yes,more_than_5_years,No,N/A
+10241,Yes,already,Yes,Clear
+10242,Yes,more_than_5_years,Yes,Clear
+10243,Yes,more_than_5_years,Yes,Clear
+10244,Yes,between_2_and_5_years,Yes,Clear
+10245,Yes,between_2_and_5_years,Yes,Clear
+10246,Yes,already,Yes,Clear
+10247,No,N/A,N/A,N/A
+10248,Yes,already,Yes,Clear
+10249,Yes,between_2_and_5_years,Yes,Clear
+10250,No,N/A,N/A,N/A
+10251,Yes,between_2_and_5_years,Yes,Not Clear
+10252,Yes,more_than_5_years,Yes,Clear
+10253,Yes,more_than_5_years,No,N/A
+10254,Yes,already,Yes,Clear
+10255,Yes,more_than_5_years,Yes,Clear
+10256,No,N/A,N/A,N/A
+10257,Yes,within_2_years,Yes,Clear
+10258,Yes,between_2_and_5_years,No,N/A
+10259,Yes,between_2_and_5_years,Yes,Clear
+10260,Yes,already,Yes,Not Clear
+10261,Yes,more_than_5_years,Yes,Clear
+10262,Yes,already,Yes,Clear
+10263,No,N/A,N/A,N/A
+10264,Yes,already,Yes,Clear
+10265,No,N/A,N/A,N/A
+10266,Yes,already,Yes,Clear
+10267,Yes,already,Yes,Clear
+10268,Yes,already,No,N/A
+10269,Yes,between_2_and_5_years,No,N/A
+10270,Yes,between_2_and_5_years,Yes,Clear
+10271,Yes,already,Yes,Clear
+10272,No,N/A,N/A,N/A
+10273,Yes,more_than_5_years,Yes,Clear
+10274,No,N/A,N/A,N/A
+10275,Yes,more_than_5_years,Yes,Not Clear
+10276,Yes,between_2_and_5_years,Yes,Clear
+10277,No,N/A,N/A,N/A
+10278,Yes,already,Yes,Clear
+10279,Yes,already,Yes,Clear
+10280,No,N/A,N/A,N/A
+10281,Yes,between_2_and_5_years,Yes,Clear
+10282,Yes,more_than_5_years,No,N/A
+10283,Yes,already,Yes,Clear
+10284,Yes,already,Yes,Clear
+10285,Yes,already,Yes,Clear
+10286,Yes,more_than_5_years,Yes,Clear
+10287,Yes,already,Yes,Clear
+10288,Yes,more_than_5_years,Yes,Clear
+10289,Yes,between_2_and_5_years,Yes,Clear
+10290,Yes,between_2_and_5_years,Yes,Not Clear
+10291,Yes,more_than_5_years,Yes,Clear
+10292,Yes,more_than_5_years,Yes,Not Clear
+10293,Yes,more_than_5_years,Yes,Clear
+10294,No,N/A,N/A,N/A
+10295,Yes,more_than_5_years,Yes,Clear
+10296,Yes,between_2_and_5_years,No,N/A
+10297,Yes,between_2_and_5_years,No,N/A
+10298,Yes,already,Yes,Clear
+10299,Yes,already,Yes,Clear
+10300,Yes,already,Yes,Clear
+10301,Yes,between_2_and_5_years,No,N/A
+10302,Yes,already,No,N/A
+10303,Yes,already,Yes,Not Clear
+10304,Yes,already,Yes,Clear
+10305,Yes,already,Yes,Clear
+10306,Yes,already,Yes,Clear
+10307,Yes,already,Yes,Clear
+10308,Yes,more_than_5_years,Yes,Clear
+10309,No,N/A,N/A,N/A
+10310,Yes,already,Yes,Clear
+10311,Yes,already,Yes,Clear
+10312,Yes,more_than_5_years,Yes,Clear
+10313,No,N/A,N/A,N/A
+10314,Yes,more_than_5_years,Yes,Clear
+10315,Yes,already,Yes,Clear
+10316,Yes,already,Yes,Clear
+10317,Yes,between_2_and_5_years,Yes,Clear
+10318,Yes,already,Yes,Clear
+10319,Yes,more_than_5_years,Yes,Not Clear
+10320,Yes,between_2_and_5_years,Yes,Not Clear
+10321,Yes,already,Yes,Not Clear
+10322,Yes,already,Yes,Clear
+10323,Yes,between_2_and_5_years,Yes,Clear
+10324,Yes,already,Yes,Clear
+10325,Yes,already,Yes,Clear
+10326,Yes,already,Yes,Clear
+10327,Yes,already,Yes,Clear
+10328,No,N/A,N/A,N/A
+10329,Yes,between_2_and_5_years,No,N/A
+10330,No,N/A,N/A,N/A
+10331,Yes,already,Yes,Clear
+10332,No,N/A,N/A,N/A
+10333,Yes,already,Yes,Clear
+10334,Yes,between_2_and_5_years,Yes,Not Clear
+10335,Yes,already,Yes,Clear
+10336,Yes,between_2_and_5_years,No,N/A
+10337,Yes,between_2_and_5_years,Yes,Clear
+10338,Yes,already,Yes,Clear
+10339,No,N/A,N/A,N/A
+10340,Yes,already,Yes,Clear
+10341,Yes,more_than_5_years,Yes,Clear
+10342,No,N/A,N/A,N/A
+10343,Yes,already,No,N/A
+10344,Yes,within_2_years,No,N/A
+10345,Yes,already,Yes,Clear
+10346,Yes,within_2_years,Yes,Clear
+10347,No,N/A,N/A,N/A
+10348,Yes,already,Yes,Clear
+10349,Yes,between_2_and_5_years,Yes,Clear
+10350,No,N/A,N/A,N/A
+10351,Yes,already,Yes,Clear
+10352,No,N/A,N/A,N/A
+10353,No,N/A,N/A,N/A
+10354,No,N/A,N/A,N/A
+10355,No,N/A,N/A,N/A
+10356,Yes,between_2_and_5_years,Yes,Not Clear
+10357,Yes,already,Yes,Clear
+10358,Yes,already,No,N/A
+10359,No,N/A,N/A,N/A
+10360,Yes,already,Yes,Not Clear
+10361,Yes,already,Yes,Clear
+10362,Yes,more_than_5_years,Yes,Clear
+10363,No,N/A,N/A,N/A
+10364,Yes,more_than_5_years,Yes,Clear
+10365,Yes,already,Yes,Clear
+10366,Yes,between_2_and_5_years,Yes,Not Clear
+10367,Yes,already,Yes,Clear
+10368,Yes,between_2_and_5_years,Yes,Clear
+10369,Yes,between_2_and_5_years,No,N/A
+10370,Yes,more_than_5_years,Yes,Clear
+10371,No,N/A,N/A,N/A
+10372,Yes,already,Yes,Clear
+10373,Yes,between_2_and_5_years,No,N/A
+10374,Yes,already,Yes,Clear
+10375,No,N/A,N/A,N/A
+10376,Yes,already,No,N/A
+10377,Yes,already,Yes,Clear
+10378,Yes,between_2_and_5_years,No,N/A
+10379,Yes,already,No,N/A
+10380,Yes,within_2_years,No,N/A
+10381,No,N/A,N/A,N/A
+10382,Yes,more_than_5_years,Yes,Not Clear
+10383,Yes,more_than_5_years,Yes,Clear
+10384,Yes,between_2_and_5_years,Yes,Clear
+10385,Yes,between_2_and_5_years,Yes,Clear
+10386,Yes,between_2_and_5_years,Yes,Clear
+10387,Yes,already,No,N/A
+10388,No,N/A,N/A,N/A
+10389,No,N/A,N/A,N/A
+10390,Yes,already,No,N/A
+10391,Yes,already,Yes,Clear
+10392,Yes,already,Yes,Clear
+10393,No,N/A,N/A,N/A
+10394,Yes,more_than_5_years,Yes,Clear
+10395,Yes,already,Yes,Clear
+10396,Yes,more_than_5_years,No,N/A
+10397,Yes,between_2_and_5_years,Yes,Clear
+10398,Yes,between_2_and_5_years,Yes,Clear
+10399,No,N/A,N/A,N/A
+10400,Yes,more_than_5_years,Yes,Clear
+10401,Yes,between_2_and_5_years,No,N/A
+10402,Yes,already,Yes,Clear
+10403,Yes,already,Yes,Clear
+10404,Yes,between_2_and_5_years,No,N/A
+10405,Yes,more_than_5_years,No,N/A
+10406,Yes,already,Yes,Clear
+10407,Yes,already,Yes,Clear
+10408,Yes,already,Yes,Clear
+10409,Yes,more_than_5_years,Yes,Clear
+10410,Yes,between_2_and_5_years,No,N/A
+10411,Yes,already,Yes,Clear
+10412,No,N/A,N/A,N/A
+10413,Yes,between_2_and_5_years,No,N/A
+10414,Yes,already,Yes,Clear
+10415,Yes,more_than_5_years,Yes,Clear
+10416,Yes,between_2_and_5_years,Yes,Clear
+10417,Yes,between_2_and_5_years,Yes,Clear
+10418,Yes,more_than_5_years,Yes,Clear
+10419,Yes,more_than_5_years,Yes,Not Clear
+10420,No,N/A,N/A,N/A
+10421,Yes,already,Yes,Clear
+10422,Yes,between_2_and_5_years,No,N/A
+10423,No,N/A,N/A,N/A
+10424,No,N/A,N/A,N/A
+10425,Yes,between_2_and_5_years,Yes,Clear
+10426,Yes,already,No,N/A
+10427,Yes,already,Yes,Clear
+10428,No,N/A,N/A,N/A
+10429,Yes,between_2_and_5_years,Yes,Clear
+10430,Yes,already,Yes,Clear
+10431,Yes,more_than_5_years,No,N/A
+10432,Yes,already,Yes,Clear
+10433,Yes,already,Yes,Clear
+10434,Yes,already,Yes,Clear
+10435,Yes,between_2_and_5_years,No,N/A
+10436,Yes,between_2_and_5_years,No,N/A
+10437,Yes,already,Yes,Clear
+10438,Yes,already,Yes,Clear
+10439,Yes,more_than_5_years,Yes,Clear
+10440,Yes,already,Yes,Not Clear
+10441,Yes,more_than_5_years,No,N/A
+10442,Yes,already,Yes,Not Clear
+10443,No,N/A,N/A,N/A
+10444,Yes,between_2_and_5_years,Yes,Clear
+10445,Yes,between_2_and_5_years,Yes,Clear
+10446,Yes,between_2_and_5_years,Yes,Clear
+10447,Yes,already,Yes,Clear
+10448,Yes,more_than_5_years,Yes,Clear
+10449,Yes,already,Yes,Clear
+10450,Yes,already,Yes,Clear
+10451,Yes,between_2_and_5_years,Yes,Not Clear
+10452,No,N/A,N/A,N/A
+10453,No,N/A,N/A,N/A
+10454,Yes,already,Yes,Clear
+10455,Yes,between_2_and_5_years,Yes,Clear
+10456,No,N/A,N/A,N/A
+10457,Yes,already,Yes,Not Clear
+10458,Yes,already,Yes,Clear
+10459,Yes,more_than_5_years,Yes,Clear
+10460,Yes,already,Yes,Clear
+10461,Yes,already,Yes,Clear
+10462,Yes,more_than_5_years,Yes,Clear
+10463,Yes,already,Yes,Clear
+10464,Yes,already,Yes,Clear
+10465,Yes,between_2_and_5_years,No,N/A
+10466,Yes,already,Yes,Clear
+10467,Yes,already,Yes,Clear
+10468,Yes,already,Yes,Clear
+10469,Yes,between_2_and_5_years,Yes,Clear
+10470,Yes,between_2_and_5_years,Yes,Clear
+10471,Yes,between_2_and_5_years,No,N/A
+10472,Yes,already,Yes,Clear
+10473,Yes,more_than_5_years,Yes,Clear
+10474,Yes,more_than_5_years,Yes,Clear
+10475,Yes,more_than_5_years,Yes,Clear
+10476,Yes,already,Yes,Clear
+10477,Yes,already,No,N/A
+10478,No,N/A,N/A,N/A
+10479,Yes,more_than_5_years,No,N/A
+10480,Yes,already,Yes,Clear
+10481,No,N/A,N/A,N/A
+10482,Yes,already,Yes,Clear
+10483,No,N/A,N/A,N/A
+10484,Yes,between_2_and_5_years,No,N/A
+10485,Yes,between_2_and_5_years,No,N/A
+10486,Yes,more_than_5_years,Yes,Clear
+10487,Yes,already,Yes,Clear
+10488,Yes,already,Yes,Clear
+10489,No,N/A,N/A,N/A
+10490,Yes,already,Yes,Clear
+10491,Yes,more_than_5_years,Yes,Clear
+10492,Yes,already,Yes,Clear
+10493,Yes,within_2_years,Yes,Clear
+10494,Yes,already,Yes,Clear
+10495,Yes,already,Yes,Not Clear
+10496,Yes,more_than_5_years,Yes,Clear
+10497,Yes,between_2_and_5_years,Yes,Clear
+10498,Yes,more_than_5_years,Yes,Clear
+10499,Yes,between_2_and_5_years,No,N/A
+10500,Yes,already,Yes,Clear
+10501,No,N/A,N/A,N/A
+10502,Yes,more_than_5_years,Yes,Not Clear
+10503,No,N/A,N/A,N/A
+10504,Yes,more_than_5_years,Yes,Clear
+10505,Yes,more_than_5_years,Yes,Clear
+10506,No,N/A,N/A,N/A
+10507,Yes,between_2_and_5_years,Yes,Not Clear
+10508,Yes,more_than_5_years,Yes,Clear
+10509,Yes,between_2_and_5_years,Yes,Not Clear
+10510,No,N/A,N/A,N/A
+10511,Yes,already,Yes,Clear
+10512,Yes,between_2_and_5_years,Yes,Not Clear
+10513,Yes,between_2_and_5_years,Yes,Clear
+10514,Yes,already,Yes,Clear
+10515,No,N/A,N/A,N/A
+10516,Yes,more_than_5_years,Yes,Clear
+10517,Yes,already,Yes,Clear
+10518,Yes,already,No,N/A
+10519,Yes,more_than_5_years,Yes,Clear
+10520,No,N/A,N/A,N/A
+10521,Yes,between_2_and_5_years,Yes,Clear
+10522,Yes,between_2_and_5_years,Yes,Not Clear
+10523,Yes,between_2_and_5_years,Yes,Clear
+10524,Yes,more_than_5_years,Yes,Clear
+10525,No,N/A,N/A,N/A
+10526,Yes,within_2_years,Yes,Clear
+10527,Yes,already,Yes,Clear
+10528,Yes,already,Yes,Clear
+10529,Yes,more_than_5_years,Yes,Clear
+10530,Yes,already,Yes,Clear
+10531,Yes,between_2_and_5_years,Yes,Clear
+10532,Yes,already,Yes,Not Clear
+10533,Yes,already,Yes,Not Clear
+10534,Yes,between_2_and_5_years,No,N/A
+10535,Yes,more_than_5_years,Yes,Clear
+10536,Yes,already,Yes,Clear
+10537,Yes,between_2_and_5_years,No,N/A
+10538,Yes,between_2_and_5_years,Yes,Clear
+10539,No,N/A,N/A,N/A
+10540,Yes,more_than_5_years,No,N/A
+10541,No,N/A,N/A,N/A
+10542,Yes,more_than_5_years,Yes,Clear
+10543,Yes,already,Yes,Clear
+10544,Yes,already,Yes,Clear
+10545,Yes,between_2_and_5_years,Yes,Clear
+10546,Yes,between_2_and_5_years,Yes,Clear
+10547,Yes,already,Yes,Clear
+10548,Yes,more_than_5_years,Yes,Clear
+10549,Yes,between_2_and_5_years,No,N/A
+10550,Yes,between_2_and_5_years,No,N/A
+10551,Yes,between_2_and_5_years,Yes,Clear
+10552,Yes,between_2_and_5_years,Yes,Clear
+10553,Yes,between_2_and_5_years,Yes,Clear
+10554,Yes,between_2_and_5_years,No,N/A
+10555,Yes,more_than_5_years,No,N/A
+10556,No,N/A,N/A,N/A
+10557,Yes,between_2_and_5_years,No,N/A
+10558,Yes,already,Yes,Clear
+10559,Yes,already,No,N/A
+10560,Yes,more_than_5_years,Yes,Clear
+10561,Yes,more_than_5_years,Yes,Clear
+10562,Yes,between_2_and_5_years,No,N/A
+10563,Yes,already,No,N/A
+10564,Yes,more_than_5_years,Yes,Clear
+10565,Yes,already,Yes,Clear
+10566,Yes,between_2_and_5_years,Yes,Not Clear
+10567,Yes,already,Yes,Clear
+10568,Yes,between_2_and_5_years,Yes,Clear
+10569,Yes,already,Yes,Clear
+10570,Yes,already,Yes,Clear
+10571,Yes,already,Yes,Clear
+10572,Yes,between_2_and_5_years,No,N/A
+10573,No,N/A,N/A,N/A
+10574,Yes,between_2_and_5_years,Yes,Clear
+10575,Yes,between_2_and_5_years,Yes,Not Clear
+10576,Yes,between_2_and_5_years,Yes,Not Clear
+10577,Yes,between_2_and_5_years,Yes,Clear
+10578,Yes,more_than_5_years,Yes,Clear
+10579,Yes,already,Yes,Clear
+10580,Yes,already,Yes,Not Clear
+10581,Yes,already,No,N/A
+10582,No,N/A,N/A,N/A
+10583,Yes,within_2_years,No,N/A
+10584,Yes,already,Yes,Clear
+10585,Yes,already,Yes,Not Clear
+10586,Yes,already,Yes,Clear
+10587,Yes,already,Yes,Clear
+10588,Yes,between_2_and_5_years,Yes,Clear
+10589,Yes,already,Yes,Clear
+10590,No,N/A,N/A,N/A
+10591,Yes,already,Yes,Clear
+10592,Yes,more_than_5_years,Yes,Clear
+10593,Yes,more_than_5_years,Yes,Not Clear
+10594,No,N/A,N/A,N/A
+10595,Yes,already,Yes,Clear
+10596,Yes,already,Yes,Clear
+10597,Yes,between_2_and_5_years,No,N/A
+10598,Yes,already,No,N/A
+10599,Yes,more_than_5_years,Yes,Clear
+10600,Yes,already,Yes,Clear
+10601,Yes,already,Yes,Clear
+10602,No,N/A,N/A,N/A
+10603,No,N/A,N/A,N/A
+10604,Yes,already,Yes,Clear
+10605,No,N/A,N/A,N/A
+10606,Yes,already,Yes,Clear
+10607,Yes,already,Yes,Clear
+10608,Yes,more_than_5_years,Yes,Not Clear
+10609,No,N/A,N/A,N/A
+10610,Yes,more_than_5_years,No,N/A
+10611,No,N/A,N/A,N/A
+10612,No,N/A,N/A,N/A
+10613,Yes,between_2_and_5_years,No,N/A
+10614,Yes,between_2_and_5_years,Yes,Not Clear
+10615,Yes,already,Yes,Clear
+10616,Yes,already,No,N/A
+10617,Yes,already,Yes,Clear
+10618,Yes,already,Yes,Clear
+10619,Yes,already,Yes,Clear
+10620,Yes,between_2_and_5_years,Yes,Clear
+10621,No,N/A,N/A,N/A
+10622,Yes,already,Yes,Clear
+10623,Yes,already,Yes,Clear
+10624,No,N/A,N/A,N/A
+10625,No,N/A,N/A,N/A
+10626,Yes,more_than_5_years,No,N/A
+10627,Yes,already,Yes,Clear
+10628,Yes,already,Yes,Clear
+10629,Yes,between_2_and_5_years,Yes,Clear
+10630,Yes,already,Yes,Not Clear
+10631,Yes,already,Yes,Clear
+10632,Yes,already,Yes,Clear
+10633,Yes,between_2_and_5_years,No,N/A
+10634,Yes,between_2_and_5_years,Yes,Clear
+10635,Yes,more_than_5_years,No,N/A
+10636,Yes,between_2_and_5_years,Yes,Clear
+10637,Yes,between_2_and_5_years,No,N/A
+10638,Yes,between_2_and_5_years,Yes,Clear
+10639,Yes,already,Yes,Clear
+10640,No,N/A,N/A,N/A
+10641,Yes,already,Yes,Not Clear
+10642,No,N/A,N/A,N/A
+10643,Yes,already,Yes,Clear
+10644,Yes,between_2_and_5_years,No,N/A
+10645,Yes,already,Yes,Not Clear
+10646,No,N/A,N/A,N/A
+10647,Yes,already,No,N/A
+10648,Yes,already,Yes,Not Clear
+10649,Yes,between_2_and_5_years,No,N/A
+10650,Yes,more_than_5_years,Yes,Clear
+10651,Yes,more_than_5_years,Yes,Clear
+10652,Yes,between_2_and_5_years,Yes,Clear
+10653,Yes,already,Yes,Clear
+10654,No,N/A,N/A,N/A
+10655,Yes,more_than_5_years,Yes,Clear
+10656,Yes,between_2_and_5_years,Yes,Not Clear
+10657,Yes,already,Yes,Clear
+10658,Yes,already,Yes,Clear
+10659,Yes,between_2_and_5_years,Yes,Not Clear
+10660,No,N/A,N/A,N/A
+10661,Yes,already,Yes,Not Clear
+10662,Yes,already,Yes,Clear
+10663,Yes,already,Yes,Clear
+10664,Yes,between_2_and_5_years,Yes,Not Clear
+10665,Yes,between_2_and_5_years,No,N/A
+10666,Yes,more_than_5_years,Yes,Clear
+10667,Yes,already,Yes,Clear
+10668,Yes,more_than_5_years,Yes,Clear
+10669,Yes,already,Yes,Not Clear
+10670,No,N/A,N/A,N/A
+10671,Yes,already,Yes,Clear
+10672,No,N/A,N/A,N/A
+10673,Yes,already,Yes,Not Clear
+10674,Yes,between_2_and_5_years,No,N/A
+10675,Yes,already,Yes,Clear
+10676,Yes,between_2_and_5_years,Yes,Not Clear
+10677,Yes,more_than_5_years,Yes,Clear
+10678,Yes,between_2_and_5_years,Yes,Clear
+10679,Yes,already,Yes,Clear
+10680,No,N/A,N/A,N/A
+10681,Yes,between_2_and_5_years,Yes,Clear
+10682,No,N/A,N/A,N/A
+10683,Yes,more_than_5_years,Yes,Not Clear
+10684,Yes,already,Yes,Not Clear
+10685,Yes,between_2_and_5_years,Yes,Clear
+10686,Yes,between_2_and_5_years,No,N/A
+10687,No,N/A,N/A,N/A
+10688,No,N/A,N/A,N/A
+10689,Yes,between_2_and_5_years,Yes,Clear
+10690,Yes,already,Yes,Clear
+10691,Yes,already,Yes,Clear
+10692,Yes,already,Yes,Clear
+10693,Yes,already,Yes,Clear
+10694,No,N/A,N/A,N/A
+10695,Yes,already,Yes,Clear
+10696,Yes,more_than_5_years,Yes,Clear
+10697,Yes,already,Yes,Clear
+10698,Yes,between_2_and_5_years,No,N/A
+10699,Yes,between_2_and_5_years,No,N/A
+10700,Yes,already,Yes,Clear
+10701,Yes,between_2_and_5_years,Yes,Clear
+10702,Yes,between_2_and_5_years,Yes,Clear
+10703,Yes,between_2_and_5_years,Yes,Not Clear
+10704,Yes,already,Yes,Clear
+10705,Yes,between_2_and_5_years,No,N/A
+10706,Yes,already,No,N/A
+10707,Yes,more_than_5_years,Yes,Clear
+10708,Yes,already,Yes,Clear
+10709,Yes,more_than_5_years,No,N/A
+10710,Yes,more_than_5_years,Yes,Not Clear
+10711,Yes,already,Yes,Not Clear
+10712,Yes,already,Yes,Clear
+10713,No,N/A,N/A,N/A
+10714,Yes,already,Yes,Clear
+10715,Yes,already,Yes,Clear
+10716,Yes,already,Yes,Clear
+10717,Yes,more_than_5_years,Yes,Clear
+10718,No,N/A,N/A,N/A
+10719,Yes,more_than_5_years,No,N/A
+10720,Yes,already,Yes,Clear
+10721,No,N/A,N/A,N/A
+10722,No,N/A,N/A,N/A
+10723,Yes,more_than_5_years,Yes,Clear
+10724,Yes,between_2_and_5_years,Yes,Clear
+10725,Yes,between_2_and_5_years,Yes,Clear
+10726,Yes,already,Yes,Not Clear
+10727,Yes,more_than_5_years,Yes,Clear
+10728,Yes,already,Yes,Clear
+10729,Yes,between_2_and_5_years,Yes,Not Clear
+10730,Yes,between_2_and_5_years,Yes,Not Clear
+10731,Yes,between_2_and_5_years,Yes,Clear
+10732,Yes,more_than_5_years,Yes,Clear
+10733,No,N/A,N/A,N/A
+10734,Yes,already,Yes,Clear
+10735,Yes,more_than_5_years,Yes,Clear
+10736,Yes,already,Yes,Clear
+10737,Yes,between_2_and_5_years,Yes,Not Clear
+10738,Yes,more_than_5_years,Yes,Not Clear
+10739,Yes,between_2_and_5_years,No,N/A
+10740,Yes,between_2_and_5_years,Yes,Not Clear
+10741,Yes,already,Yes,Clear
+10742,Yes,already,Yes,Clear
+10743,Yes,more_than_5_years,Yes,Not Clear
+10744,Yes,already,Yes,Clear
+10745,Yes,already,Yes,Clear
+10746,No,N/A,N/A,N/A
+10747,Yes,already,Yes,Clear
+10748,No,N/A,N/A,N/A
+10749,Yes,already,Yes,Not Clear
+10750,Yes,already,Yes,Clear
+10751,Yes,already,Yes,Clear
+10752,Yes,more_than_5_years,Yes,Clear
+10753,Yes,already,Yes,Clear
+10754,Yes,already,Yes,Clear
+10755,Yes,already,Yes,Clear
+10756,Yes,already,No,N/A
+10757,Yes,more_than_5_years,Yes,Clear
+10758,No,N/A,N/A,N/A
+10759,Yes,already,Yes,Clear
+10760,Yes,already,Yes,Clear
+10761,No,N/A,N/A,N/A
+10762,Yes,already,Yes,Not Clear
+10763,Yes,between_2_and_5_years,Yes,Clear
+10764,Yes,already,Yes,Clear
+10765,Yes,more_than_5_years,Yes,Clear
+10766,Yes,already,Yes,Clear
+10767,Yes,already,Yes,Clear
+10768,Yes,more_than_5_years,Yes,Clear
+10769,Yes,between_2_and_5_years,Yes,Clear
+10770,Yes,already,No,N/A
+10771,Yes,already,Yes,Clear
+10772,Yes,more_than_5_years,No,N/A
+10773,Yes,more_than_5_years,Yes,Clear
+10774,Yes,between_2_and_5_years,Yes,Not Clear
+10775,Yes,already,Yes,Clear
+10776,Yes,already,Yes,Clear
+10777,Yes,more_than_5_years,Yes,Clear
+10778,Yes,already,Yes,Clear
+10779,No,N/A,N/A,N/A
+10780,Yes,within_2_years,Yes,Clear
+10781,Yes,between_2_and_5_years,Yes,Clear
+10782,Yes,already,Yes,Clear
+10783,Yes,between_2_and_5_years,Yes,Clear
+10784,Yes,already,Yes,Clear
+10785,Yes,between_2_and_5_years,Yes,Clear
+10786,Yes,already,Yes,Clear
+10787,Yes,between_2_and_5_years,Yes,Not Clear
+10788,Yes,between_2_and_5_years,Yes,Not Clear
+10789,Yes,already,Yes,Clear
+10790,No,N/A,N/A,N/A
+10791,Yes,between_2_and_5_years,No,N/A
+10792,Yes,already,Yes,Clear
+10793,No,N/A,N/A,N/A
+10794,Yes,already,Yes,Clear
+10795,Yes,between_2_and_5_years,No,N/A
+10796,No,N/A,N/A,N/A
+10797,No,N/A,N/A,N/A
+10798,Yes,already,Yes,Clear
+10799,No,N/A,N/A,N/A
+10800,Yes,more_than_5_years,Yes,Clear
+10801,No,N/A,N/A,N/A
+10802,No,N/A,N/A,N/A
+10803,Yes,between_2_and_5_years,No,N/A
+10804,No,N/A,N/A,N/A
+10805,Yes,between_2_and_5_years,Yes,Clear
+10806,No,N/A,N/A,N/A
+10807,No,N/A,N/A,N/A
+10808,Yes,already,Yes,Clear
+10809,Yes,already,Yes,Clear
+10810,Yes,already,Yes,Clear
+10811,Yes,already,Yes,Clear
+10812,Yes,between_2_and_5_years,No,N/A
+10813,Yes,already,Yes,Clear
+10814,Yes,between_2_and_5_years,Yes,Clear
+10815,Yes,more_than_5_years,Yes,Not Clear
+10816,No,N/A,N/A,N/A
+10817,Yes,more_than_5_years,Yes,Clear
+10818,Yes,already,Yes,Clear
+10819,No,N/A,N/A,N/A
+10820,Yes,between_2_and_5_years,Yes,Not Clear
+10821,No,N/A,N/A,N/A
+10822,Yes,already,Yes,Clear
+10823,Yes,between_2_and_5_years,No,N/A
+10824,Yes,more_than_5_years,Yes,Clear
+10825,Yes,already,Yes,Clear
+10826,No,N/A,N/A,N/A
+10827,No,N/A,N/A,N/A
+10828,Yes,already,Yes,Clear
+10829,Yes,already,Yes,Clear
+10830,Yes,already,Yes,Clear
+10831,Yes,between_2_and_5_years,Yes,Clear
+10832,Yes,between_2_and_5_years,No,N/A
+10833,Yes,already,No,N/A
+10834,Yes,already,Yes,Clear
+10835,Yes,more_than_5_years,Yes,Clear
+10836,Yes,already,Yes,Not Clear
+10837,Yes,between_2_and_5_years,Yes,Clear
+10838,Yes,already,Yes,Clear
+10839,No,N/A,N/A,N/A
+10840,Yes,already,No,N/A
+10841,Yes,between_2_and_5_years,Yes,Clear
+10842,Yes,between_2_and_5_years,Yes,Not Clear
+10843,Yes,more_than_5_years,Yes,Clear
+10844,Yes,between_2_and_5_years,Yes,Not Clear
+10845,Yes,more_than_5_years,No,N/A
+10846,Yes,already,Yes,Clear
+10847,Yes,already,Yes,Clear
+10848,No,N/A,N/A,N/A
+10849,Yes,already,Yes,Clear
+10850,Yes,more_than_5_years,Yes,Clear
+10851,Yes,already,Yes,Clear
+10852,No,N/A,N/A,N/A
+10853,Yes,already,Yes,Clear
+10854,Yes,between_2_and_5_years,Yes,Clear
+10855,Yes,between_2_and_5_years,Yes,Clear
+10856,Yes,already,Yes,Clear
+10857,Yes,between_2_and_5_years,No,N/A
+10858,No,N/A,N/A,N/A
+10859,No,N/A,N/A,N/A
+10860,No,N/A,N/A,N/A
+10861,Yes,more_than_5_years,Yes,Clear
+10862,Yes,already,Yes,Clear
+10863,No,N/A,N/A,N/A
+10864,No,N/A,N/A,N/A
+10865,Yes,between_2_and_5_years,Yes,Not Clear
+10866,Yes,between_2_and_5_years,No,N/A
+10867,Yes,more_than_5_years,Yes,Clear
+10868,Yes,between_2_and_5_years,Yes,Clear
+10869,Yes,more_than_5_years,Yes,Clear
+10870,Yes,already,Yes,Clear
+10871,Yes,between_2_and_5_years,Yes,Not Clear
+10872,Yes,already,Yes,Clear
+10873,Yes,between_2_and_5_years,Yes,Not Clear
+10874,Yes,already,No,N/A
+10875,Yes,already,Yes,Clear
+10876,Yes,between_2_and_5_years,Yes,Clear
+10877,No,N/A,N/A,N/A
+10878,Yes,between_2_and_5_years,No,N/A
+10879,No,N/A,N/A,N/A
+10880,Yes,already,Yes,Clear
+10881,No,N/A,N/A,N/A
+10882,Yes,already,Yes,Clear
+10883,Yes,already,Yes,Not Clear
+10884,Yes,already,Yes,Clear
+10885,No,N/A,N/A,N/A
+10886,Yes,already,Yes,Clear
+10887,No,N/A,N/A,N/A
+10888,Yes,already,Yes,Not Clear
+10889,Yes,already,Yes,Clear
+10890,No,N/A,N/A,N/A
+10891,Yes,already,Yes,Clear
+10892,Yes,between_2_and_5_years,Yes,Clear
+10893,No,N/A,N/A,N/A
+10894,Yes,already,Yes,Clear
+10895,Yes,more_than_5_years,Yes,Not Clear
+10896,Yes,more_than_5_years,No,N/A
+10897,No,N/A,N/A,N/A
+10898,Yes,between_2_and_5_years,Yes,Not Clear
+10899,No,N/A,N/A,N/A
+10900,Yes,already,Yes,Clear
+10901,Yes,already,Yes,Clear
+10902,No,N/A,N/A,N/A
+10903,No,N/A,N/A,N/A
+10904,Yes,already,Yes,Clear
+10905,Yes,already,No,N/A
+10906,Yes,already,Yes,Clear
+10907,Yes,between_2_and_5_years,Yes,Clear
+10908,No,N/A,N/A,N/A
+10909,Yes,already,Yes,Clear
+10910,Yes,between_2_and_5_years,No,N/A
+10911,Yes,between_2_and_5_years,Yes,Clear
+10912,Yes,already,Yes,Not Clear
+10913,Yes,already,Yes,Not Clear
+10914,Yes,already,Yes,Clear
+10915,Yes,more_than_5_years,No,N/A
+10916,Yes,between_2_and_5_years,Yes,Clear
+10917,Yes,already,Yes,Clear
+10918,No,N/A,N/A,N/A
+10919,Yes,within_2_years,Yes,Clear
+10920,Yes,already,Yes,Clear
+10921,Yes,between_2_and_5_years,No,N/A
+10922,Yes,more_than_5_years,Yes,Clear
+10923,Yes,more_than_5_years,Yes,Not Clear
+10924,Yes,already,No,N/A
+10925,No,N/A,N/A,N/A
+10926,Yes,more_than_5_years,Yes,Clear
+10927,Yes,between_2_and_5_years,No,N/A
+10928,Yes,between_2_and_5_years,No,N/A
+10929,No,N/A,N/A,N/A
+10930,No,N/A,N/A,N/A
+10931,No,N/A,N/A,N/A
+10932,Yes,more_than_5_years,Yes,Clear
+10933,Yes,between_2_and_5_years,Yes,Not Clear
+10934,Yes,between_2_and_5_years,No,N/A
+10935,Yes,between_2_and_5_years,Yes,Not Clear
+10936,Yes,more_than_5_years,Yes,Clear
+10937,Yes,already,Yes,Clear
+10938,Yes,more_than_5_years,Yes,Clear
+10939,Yes,already,Yes,Clear
+10940,Yes,already,Yes,Clear
+10941,Yes,between_2_and_5_years,Yes,Clear
+10942,No,N/A,N/A,N/A
+10943,No,N/A,N/A,N/A
+10944,Yes,more_than_5_years,Yes,Clear
+10945,No,N/A,N/A,N/A
+10946,Yes,more_than_5_years,No,N/A
+10947,Yes,already,Yes,Clear
+10948,Yes,between_2_and_5_years,No,N/A
+10949,Yes,more_than_5_years,Yes,Clear
+10950,Yes,between_2_and_5_years,Yes,Clear
+10951,No,N/A,N/A,N/A
+10952,No,N/A,N/A,N/A
+10953,Yes,already,Yes,Not Clear
+10954,Yes,more_than_5_years,Yes,Clear
+10955,Yes,already,Yes,Clear
+10956,Yes,between_2_and_5_years,No,N/A
+10957,Yes,already,Yes,Clear
+10958,Yes,more_than_5_years,Yes,Clear
+10959,Yes,between_2_and_5_years,Yes,Clear
+10960,Yes,between_2_and_5_years,Yes,Not Clear
+10961,No,N/A,N/A,N/A
+10962,Yes,already,Yes,Clear
+10963,Yes,more_than_5_years,Yes,Clear
+10964,Yes,already,Yes,Clear
+10965,Yes,more_than_5_years,Yes,Not Clear
+10966,Yes,more_than_5_years,Yes,Clear
+10967,No,N/A,N/A,N/A
+10968,Yes,between_2_and_5_years,Yes,Clear
+10969,Yes,more_than_5_years,Yes,Clear
+10970,No,N/A,N/A,N/A
+10971,No,N/A,N/A,N/A
+10972,Yes,within_2_years,Yes,Clear
+10973,No,N/A,N/A,N/A
+10974,Yes,more_than_5_years,Yes,Clear
+10975,Yes,between_2_and_5_years,Yes,Not Clear
+10976,Yes,already,Yes,Clear
+10977,Yes,within_2_years,Yes,Clear
+10978,Yes,already,Yes,Clear
+10979,Yes,between_2_and_5_years,Yes,Clear
+10980,No,N/A,N/A,N/A
+10981,Yes,more_than_5_years,Yes,Clear
+10982,No,N/A,N/A,N/A
+10983,No,N/A,N/A,N/A
+10984,No,N/A,N/A,N/A
+10985,No,N/A,N/A,N/A
+10986,No,N/A,N/A,N/A
+10987,Yes,between_2_and_5_years,Yes,Clear
+10988,Yes,already,Yes,Clear
+10989,Yes,more_than_5_years,Yes,Not Clear
+10990,No,N/A,N/A,N/A
+10991,Yes,already,Yes,Clear
+10992,Yes,already,Yes,Clear
+10993,Yes,already,Yes,Clear
+10994,No,N/A,N/A,N/A
+10995,Yes,already,Yes,Clear
+10996,No,N/A,N/A,N/A
+10997,Yes,between_2_and_5_years,Yes,Not Clear
+10998,Yes,between_2_and_5_years,Yes,Clear
+10999,Yes,already,No,N/A
+11000,Yes,already,No,N/A

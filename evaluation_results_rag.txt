@@ -1,0 +1,1600 @@
+
+========== 測試樣本 1 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 台新因應氣候變遷，再進一步於 2022 年訂定了針對煤炭產業以及非典型油氣的相關...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 2 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 承諾2030年達EV100、2040年達RE100、2050年達成淨零碳排。在合...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 3 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 公司依據台灣證券交易所金融監督管理委員會所頒布接軌 IFRS 永續揭露準則導入計...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 4 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 為提升供應鏈永續管理績效，緯穎科技訂有獎勵及汰除機制，以季度評核及年度 SAQ ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 5 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 於 2023 年正式通過國際氣候變遷權威組織 - 科學基礎減碳目標倡議（SBTi...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 6 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 在鴻海，我們致力於吸引與留住優秀人才，透過提供具競爭力的薪資與福利，營造積極向上...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 7 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 健全的治理架構及有效的董事會是公司治理的良好基石，使管理階層能夠充分掌握公司經營...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 8 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 國際財務報導準則 ( IFRS ) S1、S2    辦理情形  因應永續資訊財...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 9 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 響應全球面對氣候變遷所帶來挑戰，緯創邁向低碳轉型目標，積極管理氣候相關風險與機會...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 10 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 每年固定舉辦兩場，協助供應鏈之中小企業及中高風險等一階重要供應商建立永續制度，訂...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 11 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 很多人以為企業投身公益活動就是善盡企業責任，這只對了一半。對於金融業而言，獲利與...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 12 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 導入 ISO 45001 職業安全健康管理系統並通過驗證，展現對員工安全的極致關...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 13 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司為關懷弱勢族群，設置無障礙友善櫃檯、提供身障客戶預約服務，客戶可撥打客服專...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 14 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司深知氣候風險與機會密不可分，故期望於在風險中尋找轉型契機，並將氣候變遷視為...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 15 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為降低員工職業災害發生之機率，透過職安通報機制掌握職業災害事故，啟動事件調查追蹤...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 16 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: ## 風險與機會管理    廣達建構完整的氣候風險與機會管理機制，將集團總部與子...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 17 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 責任採購  採購不道德礦產之風險  • 盡責調查  • 鼓勵冶煉廠投入負責任礦產...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 18 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 台塑公司本著「取之於社會，用之於社會」的核心價值，在謀求發展的同時，也不忘回饋社...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 19 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 同時為確保遠傳整體接班梯隊計畫具有足夠領導力板凳深度與品質，公司對於各部門之重要...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 20 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 依國巨《薪資管理辦法》執行。國巨深信員工是企業的最重要資產，在提升公司營運、團隊...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 21 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 在專利數量與品質管理方面，緯創不僅持續自主創新與專利開發，同時進行專利收購、投資...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 22 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 企業永續發展是瑞昱持續精進的核心理念與價值，瑞昱體認企業的永續經營運作和全球穩健...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 23 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為持續提升公司競爭力與員工專業發展，依據 EMC 訓練體系，2024年度訓練以「...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 24 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 聯合國永續發展目標 ( SDGs )    辦理情形  以公司治理、永續金融、客...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 25 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 於 2023 年正式通過國際氣候變遷權威組織 - 科學基礎減碳目標倡議（SBTi...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+========================================
+
+========== 測試樣本 26 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 在緯創的戰略合作夥伴關係中，供應商扮演著至關重要的角色。我們深知，與供應商的合作...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 27 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 身為全球最大的工業電腦與物聯網技術與服務的提供者，研華理解對於全球環境的責任，公...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 28 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 在能源管理策略上，研華採取 節能、創能、購能 三大階段，以三層次推進模式持續強化...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 29 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 企業永續發展是瑞昱持續精進的核心理念與價值，瑞昱體認企業的永續經營運作和全球穩健...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 30 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 陽明海運以客戶需求為導向，持續深化運籌服務，提升服務品質，為客戶創造價值。並透過...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 31 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 董事會依規定至少每季召開一次會議，經營團隊亦定期就公司營運、發展策略及永續相關議...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 32 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 緯創重視與供應商的合作與成長，以永續採購政策為基底，並回應客戶的需求，制定永續供...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 33 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 2020 年新冠疫情促使全球企業和機構加快數位轉型步伐，強調遠程工作、電子商務和...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 34 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司董事會為遠傳電信重大議題管理的最高決議及監督單位，指派公關暨企業永續處負責...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 35 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 永續經營委員會至少每季召開 1 次，2024 年共召開 4 次，議案包括追蹤小組...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 36 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 聯電集團製造廠區皆設置於工業園區內，營運據點均無位於全球或國家所列生物多樣性重要...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 37 ==========
+【檢索到的相似度最高案例】:
+領域: S;G
+文本: 此外，職業安全衛生單位 2024 年辦理各類職業安全衛生課程 35 場，共 ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 38 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司重視員工職業健康，將特殊作業健康管理、異常追蹤、疾病預防及危害評估納入預防...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 39 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 中華電信領先業界，已於 2025 年 3 月率先取得 ISO 46001 水資源...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 40 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為降低員工職業災害發生之機率，透過職安通報機制掌握職業災害事故，啟動事件調查追蹤...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 41 ==========
+【檢索到的相似度最高案例】:
+領域: E;S
+文本: 智邦科技所屬之網路通訊產業並非直接高度仰賴自然資源的產業，但鑑於生物多樣性流...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 42 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 根據世界衛生組織統計，發展遲緩兒童發生率約為 6-8%，但家扶基金會 (102 ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 43 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 元大金控身為「永續金融先行者聯盟」成員，不僅是企業資金的提供者，更是永續轉型的驅...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 44 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 為建立誠信透明之企業文化及促進健全經營，本公司訂定「檢舉案件處理辦法」，適用範圍...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 45 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 長榮航空自 1996 年起每年舉辦安全週活動，活動包括文宣競賽、宣導影片、專題講...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 46 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 日月光投控各子公司及廠區皆建立系統化的客戶投訴事件處理程序，客戶可透過電話、郵件...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 47 ==========
+【檢索到的相似度最高案例】:
+領域: E;S;G
+文本: 藥華醫藥同時考量以下觀點來確認該項議題是否為重大主題：  1. 透過利害...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 48 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 自 2020 年起，合庫銀行與臺北市政府工務局公園路燈工程管理處簽署臺北市八德路...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 49 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 世芯電子致力遵循公司治理制度相關法規，並制定「公司治理實務守則」、「誠信經營守則...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 50 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本集團自 2016 年起導入 ISO 14064-1 溫室氣體盤查，並於 201...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 51 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 鴻海持續加強再生材料的研發與應用進程，推動綠色技術在多個領域的普及，致力於提升環...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 52 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 聯電集團於 2021 年宣告加入 RE100 國際再生能源倡議，成為全球第二家加...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+========================================
+
+========== 測試樣本 53 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 國巨集團深知人才全球化趨勢，將更著重於跨國人才培育，多數公司藉由海外輸入優秀人才...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 54 ==========
+【檢索到的相似度最高案例】:
+領域: S;E
+文本: 鑑別氣候之風險與機會後，依據衝擊程度及可能性等級評量標準評估出風險指數。風險...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 55 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 健全的財務經濟基礎是企業永續發展的基石之一，集團必須注意每一元營收所涉及的產、銷...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 56 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為配合人員發展之訓練需求，本行除各分行及各部門基礎課程外，另有上銀 e 學院為跨...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 57 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司為與利害關係人有效溝通並落實永續作為，每年依循 GRI 準則與財務及非財務...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 58 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司董事會下設有「誠信經營委員會」(自2025年6月13日起調整為永續暨誠信經...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 59 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 長榮航空自成立以來，秉持「挑戰、創新、團隊」的企業精神，並以「安全、服務、永續」...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 60 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本集團自 2016 年起導入 ISO 14064-1 溫室氣體盤查，並於 201...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "N/A", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 61 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 因應5G、AI、資訊安全、隱私、區塊鏈與Web3科技發展，台灣大推動多元業務布局...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 62 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為降低員工職業災害發生之機率，透過職安通報機制掌握職業災害事故，啟動事件調查追蹤...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 63 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 研華支持同仁在研華內部的長期職涯發展，由高階管理層帶領，形塑鼓勵員工內部轉職的企...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 64 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為確保員工及其他利害關係人的基本人權受到保障，本公司遵循國際公認的人權標準，包括...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 65 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 運用公司創新研發的核心技術，結合產官學研與研究組織的長期合作機制，共同培育科技人...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 66 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 我們對環境最深切的關懷，體現在高蹺鴴從遷徙到留駐的轉變。這不僅是對台灣生態環境改...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 67 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本集團自 2016 年起導入 ISO 14064-1 溫室氣體盤查，並於 201...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 68 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本集團以系統化作法展開生物多樣性與環境永續的保育決心：  • 與黑潮海洋文化基金...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 69 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 身為全球最大的工業電腦與物聯網技術與服務的提供者，研華理解對於全球環境的責任，公...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 70 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 台泥參考《聯合國全球盟約 UNGC》永續供應鏈指南及「ISO 20400永續採購...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 71 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 目標：將ESG概念落實於金融核心業務，發揮永續影響力。效益：增進同仁永續金融素養...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 72 ==========
+【檢索到的相似度最高案例】:
+領域: E;S;G
+文本: 本公司依據聯合國永續發展目標 (SDGs) 擬定各項 ESG 行動方案，...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 73 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 和泰汽車連續9年獲台灣企業永續研訓中心「台灣企業永續獎(TCSA)」。和泰汽車獲...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 74 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 員工職涯發展：績效評核有助於健全公司人力資源體系，進一步完善整體經營體系。大立光...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+========================================
+
+========== 測試樣本 75 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 同仁如有需求 (如員工為撫育未滿 3 歲子女)，除得申請育嬰留職停薪外，亦可依工...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 76 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 企業永續發展是瑞昱持續精進的核心理念與價值，瑞昱體認企業的永續經營運作和全球穩健...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 77 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 依據美國國家標準暨技術研究院 (NIST, National Institute...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 78 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 鑑於近年來臺灣生育率持續下降，為減緩員工生育、育兒的壓力，並善盡社會責任，本公司...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 79 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 減少建築物耗能，是減緩氣候變遷的重要環節。自 2012 年投入綠建築群之布局，依...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 80 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 透過子公司台泥綠能，積極發展多元綠電(太陽能、陸域風電、地熱、漁電共生、海洋溫差...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 81 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 法令遵循處隨時掌握法令變動，並於最迅速之時間內，通知相關單位且協助其修訂內部控制...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 82 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 服務本身就是人與人的交流，透過暖心的問好、精準的回應，提升服務的溫度及專業。另一...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 83 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: ■ 發展永續智能解決方案：以本業為核心，與產業鏈夥伴合作，推出智慧節能管理系統 ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 84 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 企業各營運據點能資源使用情況統計，2024年台灣地區取水量（根據水費單）合計為4...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 85 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 人才永續重點發展    依據公司企業經營目標，規劃出永續人才發展藍圖，建立系統性...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 86 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 台達持續訂定及推動內外部氣候變遷目標，2021 年承諾 2030 年全球達成 R...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 87 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 隨著經濟的發展，固體廢棄物污染已然成為危害全球環境的重大性問題，聯合國永續發展目...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 88 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 鴻海已展示了有效鑑別和公平評估對利害關係者的過程，其中已刻一系對來自廣泛來源的環...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 89 ==========
+【檢索到的相似度最高案例】:
+領域: E;S;G
+文本: 廣達長期以來秉持「精研電腦、加速文明」的核心使命，將永續發展視為企業策略...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 90 ==========
+【檢索到的相似度最高案例】:
+領域: E;S
+文本: 智邦科技所屬之網路通訊產業並非直接高度仰賴自然資源的產業，但鑑於生物多樣性流...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 91 ==========
+【檢索到的相似度最高案例】:
+領域: 
+文本: 2024 年，在臺灣成立「工安幹事」制度，每月邀請各廠區的工安幹事、生產部門主管、...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 92 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司訂有利害關係人議合政策，建立多元且暢通的溝通管道，並承諾透過定期專責溝通，...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 93 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 自 2011 年起，基金會支持青少年表演藝術聯盟舉辦「花樣年華全國青少年戲劇節」...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 94 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 學習是永無止盡的道路，卓越是沒有終點的挑戰。延續「第四期卓越學院領導梯隊培育班」...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 95 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 此外，本集團持續推動多項綠色融資專案，支持產業低碳轉型，至2024年底國內外綠色...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 96 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司由張洪本副董事長擔任資安專責董事，並於本公司董事會下成立永續發展暨資安委員...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 97 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 秉持永續治理、誠信經營的企業經營理念，以及“以創新科技福利人群”之願景，廣達一直...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 98 ==========
+【檢索到的相似度最高案例】:
+領域: S;G
+文本: 「FBLI 智能業務管理」系統自動化彙整客戶互動與過往接觸歷程，涵蓋「需求銷...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 99 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 為提升水資源之使用效率，公司妥善利用水資源，並採取可行的污染防治和控制技術。水資...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 100 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 2024 年董事會、審計委員會及薪資報酬委員會個別董事績效評估結果皆為優良，並已...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 101 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 台塑公司對組織內的管理機制，包含董事會運作，與遵循從業道德規範、內部控制、反貪腐...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 102 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 緯穎科技以永續供應鏈、綠色創新、環境友善營運、員工與企業共善共榮為發展策略，明確...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 103 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 依南亞科技勞工及道德管理手冊每年下半年各體系應依「勞工及道德風險評估項目與標準」...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 104 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 傷害主要類型以夾、捲、切割傷為主，因此為有效預防此類事故，2024 年各廠區全面...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 105 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 中鋼以「智慧創新、綠能減碳、價值共創，成為永續成長的卓越企業」為願景，在願景引領...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 106 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 金控及轄下子公司之企業核心價值為「誠信、親切、專業、創新」，首重以「誠信」是公司...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 107 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為提供身心障礙人士更優質且便利的網路金融服務，合庫銀行除提供真人文字客服外，官網...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 108 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 很多人以為企業投身公益活動就是善盡企業責任，這只對了一半。對於金融業而言，獲利與...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 109 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 聯發科技因應產業的擴增，2024 年持續擴充 IT 資料中心之規模，共使用 19...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+========================================
+
+========== 測試樣本 110 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 馬來西亞仲利成功公司146名企業志工與身心障礙者及雪蘭莪州Kampung Kua...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 111 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 為有效落實防制洗錢及打擊資恐 (Anti-Money Laundering an...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 112 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 奇鋐科技依循ISO 9001建立了全面的品質管理系統，在各個流程環節進行嚴格的品...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 113 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 2024 年董事會、審計委員會及薪資報酬委員會個別董事績效評估結果皆為優良，並已...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 114 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 為瞭解實體風險對本行據點資產之風險衝擊，針對本行各營運據點進行實體風險評估分析。...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 115 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 過去四年，AI 為全世界帶來巨大的改變，時至今日依然還在持續演進中，相信在人類的...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 116 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 我們積極研擬推動節能減碳的可行方案，響應綠色能源政策，減少對環境衝擊，追求與環境...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 117 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 光寶營運與生產據點能源使用以外購電力為大宗，蒸氣為其次，總間接能源使用占光寶能源...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 118 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: A、B、C、D 四個等級。若供應商被評為 C 級或 D 級，瑞昱將積極輔導與協助...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 119 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為降低員工職業災害發生之機率，透過職安通報機制掌握職業災害事故，啟動事件調查追蹤...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 120 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 永續供應鏈管理架構涵蓋永續規範、供應商評鑑、風險識別與管理機制等面向，並透過與供...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 121 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 在鴻海，我們致力於吸引與留住優秀人才，透過提供具競爭力的薪資與福利，營造積極向上...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 122 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 針對董事會與高階管理層之薪酬，就董事部份本公司訂有「董事酬金給付準則」明訂董事酬...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 123 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 投入新臺幣2億7500萬元於社會回饋公益專案  2024年持續投入現金、捐贈物資...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 124 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 員工職涯發展：績效評核有助於健全公司人力資源體系，進一步完善整體經營體系。大立光...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 125 ==========
+【檢索到的相似度最高案例】:
+領域: 
+文本: 玉山金控除了面對氣候環境風險外，也積極尋找轉型的契機，在氣候相關的機會面向涵蓋了：...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 126 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司「公司治理守則」規定董事會成員組成宜考量多元化，並就本身運作、營運型態及發...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 127 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 台積公司藉由 TDDM 方法學，每年依照不同的調查目的，執行重大議題的盤點與分析...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 128 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 建置再生能源發電裝置於各大廠區屋頂建置太陽能發電系統，2024年再生能源發電量達...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 129 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為提升半導體人才質量，台積公司攜手國內大學開設半導體學程，涵蓋「元件／整合、製程...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 130 ==========
+【檢索到的相似度最高案例】:
+領域: E;S;G
+文本: 本年度報告書呈現統一超商在永續發展方面的觀點與具體作法，說明 2024 ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 131 ==========
+【檢索到的相似度最高案例】:
+領域: E;S
+文本: ### 創新思維、整合研發、降低風險  台塑石化各廠皆設有專責之製程改善部門...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 132 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 鑒於聯電業務與服務擴及全球範圍，為落實保護聯電所蒐集與利用之個資當事人隱私資訊，...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 133 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 隔年度輪流舉行運動會與員工旅遊，提升員工身心健康與團隊凝聚力。員工交流活動：每季...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 134 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 除了持續加強各市場的基礎建設和組織能力外，我們還注重營運系統建設和人力資源培育，...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 135 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 我們提供同仁安全舒適的工作環境、豐富的教育訓練及多元的職涯發展機會，競爭力展現在...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 136 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 兆豐金控推動淨零轉型，落實綠色營運，首次以集團層級榮獲環境部第六屆「國家企業環保...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 137 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 瑞昱設定 2030 年達成 50% 再生能源佔比目標，以及每年節電 1% 的能源...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 138 ==========
+【檢索到的相似度最高案例】:
+領域: G;S
+文本: 報導邊界為藥華醫藥臺灣總部(臺北辦公室及臺中工廠)、子公司泛泰醫療、美國藥華...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 139 ==========
+【檢索到的相似度最高案例】:
+領域: S;E
+文本: 台塑推動永續投資轉型，聚焦高值化、綠色轉型及數位創新為核心，致力於開發新技術...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 140 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司2024年以驅動集團加速成長、健全金控整體財務表現、保持穩健的股利政策為策...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 141 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 我們重視客戶聲音，秉持以客戶為中心之經營理念，發揮數位通路全年無休、免現場排隊、...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 142 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 舉辦第六屆「台灣大哥大永續論壇」，以「原生．多樣．創新．共融—用科技守護美好」為...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 143 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 於 2023 年正式通過國際氣候變遷權威組織 - 科學基礎減碳目標倡議（SBTi...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 144 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司為與利害關係人有效溝通並落實永續作為，每年依循 GRI 準則與財務及非財務...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 145 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 企業各營運據點能資源使用情況統計，2024年台灣地區取水量（根據水費單）合計為4...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 146 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 由於台達產品種類眾多，將分階段完成各類產品的碳足跡計算。依照 ISO 14067...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 147 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為持續提升公司競爭力與員工專業發展，依據 EMC 訓練體系，2024年度訓練以「...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 148 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 服務本身就是人與人的交流，透過暖心的問好、精準的回應，提升服務的溫度及專業。另一...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 149 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 公司持續投入綠色產品研發設計、提高再生能源使用比例，並且導入 ISO 50001...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 150 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 在鴻海，我們致力於吸引與留住優秀人才，透過提供具競爭力的薪資與福利，營造積極向上...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 151 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 智邦科技於 1999 年捐助成立「財團法人智邦藝術基金會」致力於教學環境改善、多...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 152 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 信用風險主要是因營業活動及財務活動所致，綜合考量交易對手之財務狀況、信用機構之評...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 153 ==========
+【檢索到的相似度最高案例】:
+領域: E;S
+文本: 智邦科技所屬之網路通訊產業並非直接高度仰賴自然資源的產業，但鑑於生物多樣性流...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 154 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 除逐年改造自有行舍取得綠建築標章外，自2017年起將國內外全數營運據點納入「IS...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 155 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 聯電集團除持續提升能源效率外，亦規劃多元能源使用，積極設置廠內再生能源，更將太陽...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 156 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 為降低環境負擔衝擊，進而達到資源永續，合庫金控導入「ISO 14001 環境管理...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 157 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 因長期關懷偏鄉學童，社福會特別關注偏鄉中隔代教養、新住民、低收入戶等弱勢家庭，這...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 158 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 責任採購  採購不道德礦產之風險  • 盡責調查  • 鼓勵冶煉廠投入負責任礦產...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 159 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 報告揭露及品質管理流程  議合  包容性  確實與利害關係人溝通，收集合理期待 ...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 160 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 隨著永續發展成為企業長期競爭力的關鍵要素，廣達持續深化多元面向之永續管理，從員工...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 161 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 風險應變  ■ 依據辨識風險與機會的等級與優先順序，制定相關之管理計畫  ■ 各...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 162 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本公司「公司治理守則」規定董事會成員組成宜考量多元化，並就本身運作、營運型態及發...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 163 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 台光電子除持續關注國際環境議題及趨勢外，於各廠區皆導入 ISO 14001 環境...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 164 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 和和碩集團於包括但不限於導入新產品或採取新的營運計畫前，實施風險評估，以達到降低...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 165 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 關注人才關鍵議題，新加坡亞洲新聞臺（CNA）特別製作專題《Taiwan’s te...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 166 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為提升勞動人權，除遵守台灣「勞動基準法」及相關法令，訂定工作規則核備在案、性騷擾...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 167 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: EV100(全球交通載具電動化倡議)  本公司於2024年4月29日通過EV10...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 168 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 除逐年改造自有行舍取得綠建築標章外，自2017年起將國內外全數營運據點納入「IS...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 169 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 中華電信持續以 360 度全方位視角推動數位包容行動，多年來持續投入企業資源，普...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 170 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 建置再生能源發電裝置於各大廠區屋頂建置太陽能發電系統，2024年再生能源發電量達...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 171 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為降低員工職業災害發生之機率，透過職安通報機制掌握職業災害事故，啟動事件調查追蹤...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 172 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 世芯電子以推動科技創新與人才培育為使命，積極支持學術活動與青年發展，2024 年...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 173 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 此外，本集團持續推動多項綠色融資專案，支持產業低碳轉型，至2024年底國內外綠色...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 174 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 為維護企業整體資訊安全，強化各項資訊資產安全管理，確保其機密性、完整性及可用性，...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 175 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 透過創新科技解決城市治理與產業的痛點，並減緩社會問題，是遠傳在數位轉型的發展重點...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 176 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本公司之風險管理範疇包含壽險、銀行、證券、投信、創投、資產管理等業種別，我們依循...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 177 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 聯電董事會中，所有獨立董事在加入本屆董事會之前均具有於科技產業或金融機構擔任職的...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 178 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 本公司為與利害關係人有效溝通並落實永續作為，每年依循 GRI 準則與財務及非財務...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 179 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 當世界各地的政府與企業都將永續發展視為首要目標，唯有與全民攜手推動社會永續與多元...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 180 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 隨著永續發展成為企業長期競爭力的關鍵要素，廣達持續深化多元面向之永續管理，從員工...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 181 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 氣候變遷造成的極端氣候事件、各國積極的減碳目標所帶來低碳轉型壓力，以及來自價值鏈...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 182 ==========
+【檢索到的相似度最高案例】:
+領域: G;S
+文本: 報導邊界為藥華醫藥臺灣總部(臺北辦公室及臺中工廠)、子公司泛泰醫療、美國藥華...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 183 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 2024 年董事會、審計委員會及薪資報酬委員會個別董事績效評估結果皆為優良，並已...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 184 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 淨灘活動將帶領同仁與家人前往台灣沿海地區，共同清理海灘上的塑膠垃圾與廢棄物，直接...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 185 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 統一超商為呼應減塑趨勢、回應外部關係人對於包裝包材議題之期待，我們持續關注《全球...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 186 ==========
+【檢索到的相似度最高案例】:
+領域: E;G
+文本: 緯創為激勵高階經理人、傑出關鍵專業人才及全體員工重視長期綜合績效表現，達到永...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 187 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為鼓勵員工專業服務，並安定退休後生活，台光電子設有「員工退休辦法」，為每位員工提...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 188 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本公司之風險管理範疇包含壽險、銀行、證券、投信、創投、資產管理等業種別，我們依循...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 189 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 本委員會之運作，應遵循企業永續發展為原則，指導下列事項之執行方向為主要目的：  ...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 190 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 自 2023 年 7 月起未申請電子保單之客戶，也可選擇該次變更批註以電子文件寄...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 191 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 台新在 2022 年通過 SBT 目標後設立 SBT 任務小組以落實 SBT 目...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 192 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 透過子公司台泥綠能，積極發展多元綠電(太陽能、陸域風電、地熱、漁電共生、海洋溫差...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 193 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 台積公司與供應商合作檢視並解決產能不足、品質缺陷或製程精進等問題，在資材管理組織...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 194 ==========
+【檢索到的相似度最高案例】:
+領域: G
+文本: 強化資訊安全相關管理制度遵循、落實資訊安全評估作業、配合主管機關「金融資安資訊分...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "less_than_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 195 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 陽明海運以客戶需求為導向，持續深化運籌服務，提升服務品質，為客戶創造價值。並透過...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 196 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 為提供身心障礙人士更優質且便利的網路金融服務，合庫銀行除提供真人文字客服外，官網...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 197 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 我們重視多元與共融，積極聘僱身心障礙者，實際聘僱人數為 561 名，高於《身心障...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 198 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 合庫集團永續策略藍圖係以「企業永續、環境永續、社會永續」為願景，並將 ESG 3...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================
+
+========== 測試樣本 199 ==========
+【檢索到的相似度最高案例】:
+領域: E
+文本: 本公司廢棄物大部分非於製程階段產生，多於燃料燃燒及定檢過程產出，透過源頭分類、製...
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 200 ==========
+【檢索到的相似度最高案例】:
+領域: S
+文本: 開發多種選擇的重大傷病卡商品，包括提供臺、外幣滿期給付的重大傷病卡養老險「富邦人...
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+========================================

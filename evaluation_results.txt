@@ -1,0 +1,240 @@
+
+========== 測試樣本 1 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "完成", "verification_timeline": "2023-12-18", "evidence_status": "有證據支持", "evidence_quality": "證據清晰、準確", "evidence_relevance": "證據直接關聯", "evidence_timeliness": "證據時間正確"}
+========================================
+
+========== 測試樣本 2 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "完成", "verification_timeline": "2023-09-01 至 2023-09-01", "evidence_status": "有證據支持", "evidence_quality": "證據清晰、準確"}
+========================================
+
+========== 測試樣本 3 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-12, 2025, 2026, 2027", "evidence_status": "有證據支持", "evidence_quality": "證據清晰可讀，支持性強"}
+========================================
+
+========== 測試樣本 4 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-12-31", "evidence_status": "已提供", "evidence_quality": "清晰、準確"}
+========================================
+
+========== 測試樣本 5 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-10-08 至 2024-10-09", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "evidence_relevance": "證據與文本內容相關"}
+========================================
+
+========== 測試樣本 6 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已確認", "verification_timeline": "2023-12-28", "evidence_status": "有證據支持", "evidence_quality": "證據清晰、準確", "narrative_status": "已確認", "narrative_timeline": "2023-12-28", "evidence_type": "照片", "evidence_description": "照片顯示萬海船員正在進行安全訓練和救生演习。", "narrative_type": "描述", "narrative_description": "照片中的船員正在進行安全訓練和救生演习，展示了萬海船員對安全的重視和對乘客的保護。"}
+========================================
+
+========== 測試樣本 7 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已承諾", "verification_timeline": "2024-01-31", "evidence_status": "有證據支持", "evidence_quality": "證據清晰可讀", "narrative_status": "已撰寫"}
+========================================
+
+========== 測試樣本 8 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已承諾", "verification_timeline": "2023-12-31 至 2024-12-31", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、可驗證", "narrative": "廣達自2024年起開始推動IFRS永續資訊揭露準則導入計畫，旨在更全面地反映公司面對的永續風險及機會。此計畫包括了環境、社會與治理（E、S、G）相關的風險和機會，並將這些因素與財務評估相結合，通過特定的報告機制向董事會報告，以確保公司在營運策略和金融治理方面能夠有效反應。"}
+========================================
+
+========== 測試樣本 9 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-01-05 至 2024-01-06", "evidence_status": "已確認", "evidence_quality": "充分"}
+========================================
+
+========== 測試樣本 10 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已承諾", "verification_timeline": "2023-09-15", "evidence_status": "有證據支持", "evidence_quality": "高", "evidence_detail": "1. 預防醫學：定期進行疾病防治，確保乳牛健康。 2. 畜舍建構：優化飼養環境，提高動物福利。 3. 营養配方：提供均衡營養，促進動物成長。 4. 飲水衛生：保持飲水清潔，防止疾病傳播。 5. 永續經營：推動生態友善生產方式，減少環境負擔。"}
+========================================
+
+========== 測試樣本 11 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已達成", "verification_timeline": "2021-01-01 至 2026-12-31", "evidence_status": "確認文件及紀錄", "evidence_quality": "證據清晰可讀, 有相關證明文件"}
+========================================
+
+========== 測試樣本 12 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"error": "無法提取有效 JSON"}
+========================================
+
+========== 測試樣本 13 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-11-14", "evidence_status": "已確認", "evidence_quality": "清晰可辨", "evidence_description": "照片顯示合庫證券各營業據點設有高齡及無障礙服務專區，並配有急救證照服務人員和老花眼鏡、血壓計等輔助設備。"}
+========================================
+
+========== 測試樣本 14 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已承諾", "verification_timeline": "2024-01-31", "evidence_status": "已提供", "evidence_quality": "證據清晰、準確"}
+========================================
+
+========== 測試樣本 15 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "YES", "verification_timeline": "2024-01-16", "evidence_status": "YES", "evidence_quality": "YES"}
+========================================
+
+========== 測試樣本 16 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-01-31 至 2024-02-28", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "narrative": "N/A"}
+========================================
+
+========== 測試樣本 17 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-15 至 2024-01-15", "evidence_status": "已提供證據", "evidence_quality": "證據清晰，可驗證"}
+========================================
+
+========== 測試樣本 18 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-15 至 2024-01-15", "evidence_status": "已確認", "evidence_quality": "證據清晰，可追溯"}
+========================================
+
+========== 測試樣本 19 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已達成", "verification_timeline": "2024-10-31 至 2025-06-30", "evidence_status": "有證據支持", "evidence_quality": "證據清晰、準確", "narrative": "透過舉辦領導學程，我們成功地提升了主管們的領導管理能力，增強了組織內部的領導人才密度，為迎接未來挑戰做好準備。"}
+========================================
+
+========== 測試樣本 20 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "FILLED", "verification_timeline": "2023-12-16", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 21 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "fulfilled", "verification_timeline": ["2023-04-06", "2023-04-07"], "evidence_status": "verified", "evidence_quality": "high"}
+========================================
+
+========== 測試樣本 22 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-01-31 至 2024-02-07", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "evidence_relevance": "證據與文本內容相符", "evidence_integrity": "證據完整無誤", "evidence_availability": "證據可隨時查閱", "evidence_explanation": "證據包括永續發展委員會組織架構圖、永續發展中心職責說明、永續發展報告書審閱流程圖、董事會永續報告書審閱記錄表等。證據均為正式文件或影像紀錄，且與文本描述一致。"}
+========================================
+
+========== 測試樣本 23 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "within_2_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-04", "evidence_status": "已確認", "evidence_quality": "高", "narrative": "N/A"}
+========================================
+
+========== 測試樣本 24 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-05-06 至 2024-05-08", "evidence_status": "已提供", "evidence_quality": "證據清晰、準確"}
+========================================
+
+========== 測試樣本 25 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"error": "無法提取有效 JSON"}
+========================================
+
+========== 測試樣本 26 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-15 至 2024-01-15", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "evidence_relevance": "證據與文本內容相關"}
+========================================
+
+========== 測試樣本 27 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024/07/08 - 2024/09/08", "evidence_status": "已確認", "evidence_quality": "充分且準確"}
+========================================
+
+========== 測試樣本 28 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-03-16", "evidence_status": "已確認", "evidence_quality": "清晰可讀, 有證據支持"}
+========================================
+
+========== 測試樣本 29 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-31 至 2024-12-31", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、可驗證"}
+========================================
+
+========== 測試樣本 30 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-05 至 2024-01-08", "evidence_status": "已確認", "evidence_quality": "證據清晰可讀，支持文本內容"}
+========================================
+
+========== 測試樣本 31 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-06-30 至 2024-12-31", "evidence_status": "已提供證據", "evidence_quality": "證據清晰可讀, 視覺效果良好"}
+========================================
+
+========== 測試樣本 32 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "FILLED", "verification_timeline": "2023-10-14 15:48:09, 2023-10-14 16:07:41", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 33 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "fulfilled", "verification_timeline": "2024-01-31", "evidence_status": "verified", "evidence_quality": "high"}
+========================================
+
+========== 測試樣本 34 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已承諾", "verification_timeline": "2025/06/18 至 2025/07/18", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "narrative_status": "已撰寫說明", "narrative_quality": "說明明確、客觀"}
+========================================
+
+========== 測試樣本 35 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": ["2024-05-08", "2024-06-09"], "evidence_status": "已確認", "evidence_quality": "充分", "dispute_resolution": "無爭議"}
+========================================
+
+========== 測試樣本 36 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "成功", "verification_timeline": "2024-05-16 至 2024-07-16", "evidence_status": "已確認", "evidence_quality": "證據清晰，可追溯"}
+========================================
+
+========== 測試樣本 37 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"error": "無法提取有效 JSON"}
+========================================
+
+========== 測試樣本 38 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-15 至 2024-01-15", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確", "evidence_relevance": "證據與宣導目的相關"}
+========================================
+
+========== 測試樣本 39 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-15", "evidence_status": "已提供證據", "evidence_quality": "證據清晰可讀，支持文本內容"}
+========================================
+
+========== 測試樣本 40 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-31 至 2024-12-31", "evidence_status": "已提供證據", "evidence_quality": "證據清晰可讀, 規範準確"}
+========================================
+
+========== 測試樣本 41 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "more_than_5_years", "evidence_status": "No", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-18 至 2023-12-26", "evidence_status": "已提供證據", "evidence_quality": "證據清晰、準確"}
+========================================
+
+========== 測試樣本 42 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2024-12-31", "evidence_status": "已提供證據", "evidence_quality": "高", "evidence_detail": "1. 2024 年捐血活動照片；2. 2024 年與兒童醫院合作宣傳及募款的照片；3. 2024 年與兒童醫院合作支持的案例報導。"}
+========================================
+
+========== 測試樣本 43 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已達成", "verification_timeline": "2024.12.31", "evidence_status": "有證據支持", "evidence_quality": "高", "narrative": "第一金控於2024年獲金管會指定為「永續金融先行者聯盟」成員，並擔任「金融業淨零推動工作平台-國內外推廣工作群」召集人。此外，第一金控加入碳核算金融聯盟(PCAF)倡議及科學基礎減量目標倡議(SBTi)，進行集團投融資部位財務碳排放量盤查，並取得英國標準協會(BSI)「LEVEL-5+」最高等級認證。"}
+========================================
+
+========== 測試樣本 44 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": "2023-12-28 至 2024-01-05", "evidence_status": "已提供證據", "evidence_quality": "證據清晰可讀，支持文本內容"}
+========================================
+
+========== 測試樣本 45 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "between_2_and_5_years", "evidence_status": "Yes", "evidence_quality": "Not Clear"}
+【模型預測】: {"promise_status": "已簽署", "verification_timeline": "2023/12/28 - 2024/01/05", "evidence_status": "有證據支持", "evidence_quality": "證據清晰、可追溯", "dispute_status": "無爭議", "renewal_status": "否", "additional_notes": "N/A"}
+========================================
+
+========== 測試樣本 46 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "fulfilled", "verification_timeline": "2023-11-14", "evidence_status": "verified", "evidence_quality": "high"}
+========================================
+
+========== 測試樣本 47 ==========
+【正確答案】: {"promise_status": "No", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+【模型預測】: {"promise_status": "N/A", "verification_timeline": "N/A", "evidence_status": "N/A", "evidence_quality": "N/A"}
+========================================
+
+========== 測試樣本 48 ==========
+【正確答案】: {"promise_status": "Yes", "verification_timeline": "already", "evidence_status": "Yes", "evidence_quality": "Clear"}
+【模型預測】: {"promise_status": "已完成", "verification_timeline": ["2023-09-15", "2024-09-15"], "evidence_status": "已提供證據", "evidence_quality": "證據清晰可讀", "evidence": [{"date": "2023-09-15", "description": "合庫銀行認養新北市三芝淺水灣海岸線獲新北市政府環境保護局致贈感謝狀"}, {"date": "2024-09-15", "description": "合庫銀行新增認養新北市萬里翡翠灣海岸線"}]}
+========================================
